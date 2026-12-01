@@ -73,6 +73,7 @@
             <div class="method-heading"><span class="method-glyph" aria-hidden="true">ㄅ</span><span class="method-tag">適合連續輸入</span></div>
             <h3>好打注音</h3>
             <p>先把一句話接著打下去，再換選需要調整的字，讓輸入跟上你的想法。</p>
+            <p class="tone-feature-note">也可開啟「省略聲調（實驗中）」，連續輸入讀音；此選項預設關閉。</p>
             <div class="composition-example" aria-label="整句輸入概念示意：請假要去哪裡玩呢">
               <span>請</span><span>假</span><span>要</span><span>去</span><span>哪</span><span>裡</span><span class="example-selected">玩</span><span>呢</span>
             </div>
@@ -116,22 +117,51 @@
       </div>
     </section>
 
-    <section class="section mobile-section" aria-labelledby="mobile-title">
-      <div class="container mobile-layout">
-        <div class="mobile-screens" data-reveal>
-          <figure class="phone-shot phone-shot-ios"><img src="assets/images/ios-candidates-v1.5.1.png" width="1206" height="2622" alt="iPhone 的琦琦鍵盤實際畫面，顯示好打注音組字格、候選字與完整注音鍵位" loading="lazy" decoding="async"><figcaption>iPhone · 1.5.1</figcaption></figure>
-          <figure class="phone-shot phone-shot-android"><img src="assets/images/android-candidates-v1.5.1.png" width="1344" height="2992" alt="Android 的琦琦鍵盤實際畫面，顯示好打注音的句中選字與注音鍵盤" loading="lazy" decoding="async"><figcaption>Android · 1.5.1</figcaption></figure>
+    <section class="section mobile-section comparison-section" aria-labelledby="mobile-title">
+      <div class="container">
+        <div class="comparison-intro" data-reveal>
+          <p class="eyebrow">同一句話，三種輸入方式</p>
+          <h2 id="mobile-title">聲調照常打，<br class="mobile-break">也能試試省略聲調。</h2>
+          <p>傳統注音逐字選字，好打注音連續組句。「省略聲調（實驗中）」預設關閉；開啟後可連續輸入讀音，也能照常輸入聲調。</p>
+          <p class="comparison-sentence">示範句：<strong>請假要去哪裡玩呢去海邊</strong></p>
         </div>
-        <div class="mobile-copy" data-reveal>
-          <p class="eyebrow">熟悉的鍵位，也在手機上</p>
-          <h2 id="mobile-title">換成觸控，<br>習慣也能帶著走。</h2>
-          <p>手機與平板保留完整五排標準注音鍵位。也能依自己的使用方式，調整鍵盤版面、字體與按鍵間隔。</p>
-          <div class="privacy-note"><span class="privacy-mark" aria-hidden="true">本機</span><div><h3>打字，在裝置上完成</h3><p>iOS 鍵盤不要求「完整取用」；Android 輸入法不需網路權限。</p></div></div>
-          <p class="fine-print">實體鍵盤：Android 支援外接鍵盤；iPhone／iPad 限在琦琦 App 的實體鍵盤編輯器使用，完成後可複製或分享。</p>
-          <div class="inline-links"><a class="text-link" href="https://github.com/polobread/KeyKey/blob/master/IOS_INSTALL.md">iPhone / iPad 指南</a><a class="text-link" href="https://github.com/polobread/KeyKey/blob/master/ANDROID_INSTALL.md">Android 指南</a></div>
+        <div class="mobile-screens tone-comparison three-way-comparison" data-reveal>
+          <figure class="phone-shot tone-shot">
+            <figcaption><strong>傳統注音</strong><span>照常輸入聲調，逐字選字</span></figcaption>
+            <img src="assets/images/android-traditional-v1.5.3.png" width="1344" height="2992" alt="Android 1.5.3 傳統注音的完整實際畫面，以請假要去哪裡玩呢去海邊示範逐字輸入與選字" loading="lazy" decoding="async">
+          </figure>
+          <figure class="phone-shot tone-shot">
+            <figcaption><strong>好打注音</strong><span>未開啟省略聲調</span></figcaption>
+            <img src="assets/images/android-smart-tones-v1.5.3.png" width="1344" height="2992" alt="Android 1.5.3 好打注音未開啟省略聲調的完整實際畫面，以請假要去哪裡玩呢去海邊示範讀音與聲調輸入" loading="lazy" decoding="async">
+          </figure>
+          <figure class="phone-shot tone-shot">
+            <figcaption><strong>好打注音</strong><span>開啟省略聲調（實驗中）</span></figcaption>
+            <img src="assets/images/android-smart-omit-tones-v1.5.3.png" width="1344" height="2992" alt="Android 1.5.3 好打注音開啟省略聲調實驗選項的完整實際畫面，以請假要去哪裡玩呢去海邊示範連續輸入讀音" loading="lazy" decoding="async">
+          </figure>
+        </div>
+        <div class="comparison-details">
+          <div class="typing-cost" aria-label="這句示範的動作數" data-reveal>
+            <p class="typing-cost-title">這句話的動作數</p>
+            <p class="typing-cost-summary" data-typing-cost-summary>相較傳統注音，本句的好打注音未開省略少 <strong>2</strong> 次；開啟省略少 <strong>13</strong> 次。</p>
+            <table class="typing-cost-table" aria-label="請假要去哪裡玩呢去海邊三種輸入方式實測動作數">
+              <thead><tr><th scope="col">輸入方式</th><th scope="col">注音<br>按鍵</th><th scope="col">選字<br>修正</th><th scope="col">確認</th><th scope="col">合計</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">傳統注音</th><td>36</td><td>4</td><td>1</td><td>41</td></tr>
+                <tr><th scope="row">好打注音<small>未開省略聲調</small></th><td>36</td><td>2</td><td>1</td><td>39</td></tr>
+                <tr><th scope="row">好打注音<small>開啟省略聲調</small></th><td>25</td><td>2</td><td>1</td><td>28</td></tr>
+              </tbody>
+            </table>
+            <p class="typing-cost-detail">開啟省略聲調，比未開啟少 11 次。本次傳統注音改選「假、哪、裡、玩」，共 4 次；兩種好打注音都只需改選「玩」，點字開候選與選字共 2 次。三組皆未翻頁。</p>
+            <p class="typing-cost-note">這是本句在 Android 1.5.3 的實測：每組先清空學習資料，從空白輸入到完整句子確認。傳統注音會隨後續輸入自動確認首選，不另外逐字加計確認。其他句子的節省次數會依輸入與選字結果而異。</p>
+          </div>
+          <div class="mobile-copy" data-reveal>
+            <div class="privacy-note"><span class="privacy-mark" aria-hidden="true">本機</span><div><h3>打字，在裝置上完成</h3><p>iOS 鍵盤不要求「完整取用」；Android 輸入法不需網路權限。</p></div></div>
+            <p class="fine-print">實體鍵盤：Android 支援外接鍵盤；iPhone／iPad 限在琦琦 App 的實體鍵盤編輯器使用，完成後可複製或分享。</p>
+            <div class="inline-links"><a class="text-link" href="https://github.com/polobread/KeyKey/blob/master/IOS_INSTALL.md">iPhone / iPad 指南</a><a class="text-link" href="https://github.com/polobread/KeyKey/blob/master/ANDROID_INSTALL.md">Android 指南</a></div>
+          </div>
         </div>
       </div>
-      <p class="container screenshot-note">以上為 1.5.1 版本的實際操作畫面；介面與功能依目前版本、裝置及平台而異。</p>
+      <p class="container screenshot-note">三張比較圖為 Android 1.5.3 模擬器最後確認前的完整實際畫面；表中已計入隨後按 Enter 的 1 次確認。上方桌面示範為 macOS 1.5.1。介面與功能依目前版本、裝置及平台而異。</p>
     </section>
 
     <section class="section download-section" id="download" aria-labelledby="download-title">
@@ -146,6 +176,7 @@
           <article class="download-card" data-reveal><p class="platform-category">Fcitx 5 桌面環境</p><h3>FreeBSD</h3><p class="system-requirement">透過 ports / pkg 安裝<br>搭配 Fcitx 5 使用</p><p class="download-description">依指南安裝並加入輸入法。套件庫版本可能較晚上架。</p><a class="button button-secondary" href="https://github.com/polobread/KeyKey/blob/master/FREEBSD_INSTALL.md">查看安裝方式</a><a class="guide-link" href="https://www.freshports.org/chinese/fcitx5-keykey/">查看 FreeBSD 套件</a></article>
         </div>
         <p class="download-note">桌面安裝包以正式 Release 為準；手機版以商店所列版本為準。各平台介面、設定與功能可能不同。</p>
+        <p class="download-note support-note">尚未支持開發的手機版使用者，滿 30 天後會看到「歡迎付費支持」提示；仍可完整使用輸入功能。</p>
       </div>
     </section>
 
@@ -165,7 +196,7 @@
         <div class="faq-heading" data-reveal><p class="eyebrow">開始之前，你可能想知道</p><h2 id="faq-title">常見問題</h2><p>還有其他問題？<br>歡迎到 GitHub 告訴我們。</p><a class="text-link" href="https://github.com/polobread/KeyKey/issues">問題回報</a></div>
         <dl class="faq-list">
           <div data-reveal><dt>好打注音和傳統注音有什麼不同？</dt><dd>好打注音適合連續輸入讀音後組句，再換選需要調整的字。傳統注音保留逐字選字的方式；也能依習慣選用倉頡或簡易。</dd></div>
-          <div data-reveal><dt>手機版需要付費才能打字嗎？</dt><dd>iOS 與 Android 的輸入功能免費。你可以選擇一次性支持開發，未付費也能完整使用輸入功能；支持金額以商店付款畫面為準。</dd></div>
+          <div data-reveal><dt>手機版需要付費才能打字嗎？</dt><dd>尚未支持開發時，Android 安裝滿 30 天、iOS 首次使用滿 30 天後，會顯示「歡迎付費支持」提示。所有輸入功能仍可使用；一次性支持開發或恢復既有購買後，可移除提示。金額以商店付款畫面為準。</dd></div>
           <div data-reveal><dt>打字需要連網嗎？</dt><dd>手機版的查字、組字與選字在裝置上執行。iOS 鍵盤不要求「完整取用」，Android 輸入法不需網路權限。下載、商店付款與桌面更新另依各服務運作。</dd></div>
           <div data-reveal><dt>可以使用外接鍵盤嗎？</dt><dd>Android 支援 USB、藍牙外接鍵盤。iPhone／iPad 的外接鍵盤功能限在琦琦 App 內的實體鍵盤編輯器使用，完成後可複製或分享至其他 App。</dd></div>
           <div data-reveal><dt>安裝後為什麼找不到琦琦？</dt><dd>除了安裝，還需要依平台加入或啟用輸入法。Windows、macOS 安裝或升級後請登出再登入；手機版需在系統鍵盤設定啟用，再切換成琦琦。請參考上方對應平台的安裝指南。</dd></div>
