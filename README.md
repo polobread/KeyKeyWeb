@@ -33,17 +33,27 @@ assets/images/      產品圖示與操作截圖
 
 好打注音的「省略聲調（實驗中）」預設關閉；開啟後可連續輸入讀音，亦保留聲調輸入。Android 安裝滿 30 天、iOS 首次使用滿 30 天後，尚未支持開發的使用者會看到「歡迎付費支持」提示；輸入功能仍可完整使用。一次性支持或恢復購買可移除提示。
 
+倉頡提前選字需搭配「即時候選」與「未打完也能選字」；桌面版兩項預設關閉。示範以「喬」的完整字根「竹大口月口」（HKRBR）為例，輸入「竹大」（HK）即可從候選選取，實際候選編號依字型、字集與設定而異。設定入口及各平台預設值以原專案指南為準。
+
+Windows 入門段落以熟悉微軟注音／新注音的使用者為對象，區分「ㄅ／英」中英狀態與「半／全」字寬狀態，再介紹傳統注音、啟動模式、Caps Lock 與數字鍵盤選字。Caps Lock 選項預設開啟；圖片勾選狀態是使用者個人設定。數字鍵盤選字需開啟選項與 Num Lock，且候選窗已顯示；好打注音另需使用 12345678 選字按鍵。
+
 ## 圖片來源
 
-桌面示範使用 macOS 1.5.1 截圖；聲調比較使用 Android 1.5.3 模擬器的實際操作畫面。截圖版本與商店目前提供的版本分開記錄，不以圖片版號推定發布狀態。Android 比較保留完整原圖，未後製組字、讀音或候選內容。
+桌面好打注音示範使用 Windows 1.5.1 與 macOS 1.3.7 截圖，倉頡提前選字示範使用 Windows 1.5.1 截圖；聲調比較使用 Android 1.5.3 模擬器的實際操作畫面。截圖版本與商店目前提供的版本分開記錄，不以圖片版號推定發布狀態。Android 比較保留完整原圖，未後製組字、讀音或候選內容。
 
 | 本站檔案 | 來源與用途 |
 | --- | --- |
-| `assets/images/macos-candidates-v1.5.1.png` | 原專案 `docs/images/keykey-macos-v151-smart-mandarin-candidates.png`；macOS 1.5.1 句中選字 |
+| `assets/images/keykey-windows-general-settings.png` | 使用者於 2026-12-02 提供的 Windows 一般設定原圖（874 × 702），畫面內顯示 1.5.3；未改勾選狀態或介面文字 |
+| `assets/images/keykey-windows-v151-win06-traditional-candidates-win11.png` | 原專案同名 `docs/images/` 截圖（507 × 354）；Windows 1.5.1 傳統注音逐字選字 |
+| `assets/images/keykey-windows-v151-win07a-smart-wan-candidates-win11.png` | 原專案 `docs/images/keykey-windows-v151-win07a-smart-wan-candidates-win11.png`；Windows 1.5.1 句中選字 |
+| `assets/images/keykey-windows-v151-win09b-cangjie-candidates-win11.png` | 原專案 `docs/images/keykey-windows-v151-win09b-cangjie-candidates-win11.png`；Windows 1.5.1 倉頡輸入竹大後提前選喬 |
+| `assets/images/keykey-macos-v137-mac07-middle-candidate-apple-silicon.png` | 原專案 `docs/images/keykey-macos-v137-mac07-middle-candidate-apple-silicon.png`；macOS 1.3.7 句中選字，正確顯示「請假要去哪裡玩呢去海邊」 |
 | `assets/images/android-traditional-v1.5.3.png` | Android 1.5.3 模擬器實際操作；傳統注音逐字輸入與選字 |
 | `assets/images/android-smart-tones-v1.5.3.png` | Android 1.5.3 模擬器實際操作；好打注音未開啟省略聲調 |
 | `assets/images/android-smart-omit-tones-v1.5.3.png` | Android 1.5.3 模擬器實際操作；好打注音開啟省略聲調（實驗中） |
 | `assets/images/keykey-icon.png` | 原專案 `Source/Loaders/iOS-Keyboard/ContainerApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png`（1024 × 1024） |
+
+macOS 1.3.7 圖片的實拍環境與版本核對見原專案 `docs/CROSS_PLATFORM_SCREENSHOT_PLAN.md` 的 MAC-07a／MAC-06a 紀錄。桌面圖片以原始像素尺寸呈現，窄螢幕等比例縮放；每張操作截圖均提供「查看原圖」連結。
 
 三張 Android 示範使用同一句「請假要去哪裡玩呢去海邊」，分別比較傳統注音、好打注音未開啟省略聲調、好打注音開啟省略聲調（實驗中）。
 
