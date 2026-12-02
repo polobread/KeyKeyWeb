@@ -1,0 +1,103 @@
+/* Additional reading, with the same static product design as the homepage. */
+.site-nav a[aria-current="page"] { color: var(--purple); font-weight: 600; }
+.advanced-intro { padding-block: 80px 48px; background: linear-gradient(180deg, #fcf9fe, #fff); }
+.advanced-intro h1 { max-width: 920px; }
+.advanced-lead { max-width: 750px; margin-top: 1.5rem; color: var(--muted); font-size: 1.125rem; line-height: 1.95; }
+.advanced-contents { display: flex; flex-wrap: wrap; gap: .75rem 1.75rem; margin-top: 2.5rem; padding-block: 1.25rem; border-block: 1px solid var(--line); }
+.advanced-contents a { color: var(--purple); font-size: .9375rem; text-decoration-color: #c99ad1; text-underline-offset: .3rem; }
+.advanced-section { padding-block: 88px; }
+.advanced-section + .advanced-section { border-top: 1px solid var(--line); }
+.advanced-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 72px; align-items: start; }
+.advanced-section-copy > p:not(.eyebrow), .advanced-section-heading > p:not(.eyebrow) { margin-top: 1.25rem; color: var(--muted); font-size: 1.0625rem; line-height: 1.95; }
+.advanced-section-heading { max-width: 840px; margin-bottom: 2.5rem; }
+.advanced-section-copy > .text-link { display: inline-block; margin-top: 1.5rem; }
+.advanced-page code { color: #652571; font: 1rem/1.7 ui-monospace, SFMono-Regular, Consolas, monospace; overflow-wrap: anywhere; }
+.advanced-page p.advanced-note { color: #776b7e; font-size: .875rem; line-height: 1.9; }
+.keyboard-table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 1rem; line-height: 1.8; }
+.keyboard-table caption { margin-bottom: 1.25rem; color: var(--ink); font-size: 1rem; font-weight: 600; text-align: left; }
+.keyboard-table th, .keyboard-table td { padding: 1rem .5rem; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.keyboard-table th:first-child { width: 28%; padding-left: 0; }
+.keyboard-table th:last-child { width: 32%; }
+.keyboard-table thead { border-bottom: 1px solid #dacee2; }
+.keyboard-table thead th { color: var(--muted); font-size: .875rem; font-weight: 500; }
+.keyboard-table tbody tr { border-bottom: 1px solid var(--line); }
+.keyboard-table tbody th { font-weight: 550; }
+.omit-example { margin-block: 1.75rem 1rem; padding: 1.25rem; background: var(--soft); border-radius: .75rem; }
+.omit-example h3 { font-size: 1.0625rem; }
+.omit-example p { margin-top: .5rem; color: var(--muted); font-size: 1rem; line-height: 1.9; }
+.keyboard-reference > .text-link { font-size: .9375rem; }
+.model-section { background: #f8f6fb; }
+.model-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; margin: 0 0 2.5rem; }
+.model-stats > div { padding-block: 1.25rem; border-top: 1px solid #dcd0e3; }
+.model-stats dt { color: #725a7d; font-size: 1rem; }
+.model-stats dd { margin: .6rem 0; color: var(--purple); font-size: clamp(2.6rem, 4.5vw, 4rem); font-weight: 600; line-height: 1.3; letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+.model-stats dd span { margin-left: .75rem; color: var(--muted); font-size: 1rem; font-weight: 400; letter-spacing: 0; }
+.model-stats .model-description { margin: 0; color: var(--muted); font-size: 1rem; font-weight: 400; line-height: 1.9; letter-spacing: 0; }
+.model-context { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; margin-bottom: 1.75rem; }
+.model-context h3 { font-size: 1.125rem; }
+.model-context p { margin-top: .6rem; color: var(--muted); font-size: 1rem; line-height: 1.9; }
+.advanced-source-links { display: flex; flex-wrap: wrap; gap: 1rem 1.75rem; margin-top: 1.5rem; }
+.advanced-source-links .text-link { font-size: .9375rem; }
+.conversion-example { display: flex; align-items: center; justify-content: flex-start; flex-wrap: wrap; gap: 1.25rem; margin-block: 2rem 1rem; }
+.conversion-example > div { display: grid; gap: .4rem; }
+.conversion-example span { color: var(--muted); font-size: .875rem; }
+.conversion-example strong { color: var(--purple); font-size: 2.5rem; font-weight: 500; line-height: 1.5; }
+.conversion-example .conversion-action { padding-inline: .5rem; }
+.advanced-rows { display: grid; gap: 1.5rem; margin: 0; }
+.advanced-rows > div { padding-top: 1.2rem; border-top: 1px solid var(--line); }
+.advanced-rows dt { font-size: 1.0625rem; font-weight: 600; }
+.advanced-rows dd { margin: .5rem 0 0; color: var(--muted); font-size: 1rem; line-height: 1.9; }
+.candidate-section { background: #fbfafd; }
+.candidate-comparison { display: flex; justify-content: center; align-items: flex-start; gap: 48px; }
+.candidate-comparison figure { flex: 0 1 auto; min-width: 0; }
+.candidate-comparison figcaption { margin-bottom: 1rem; color: var(--muted); font-size: 1rem; }
+.candidate-comparison img { width: auto; max-width: 100%; height: auto; }
+.candidate-comparison .text-link { display: inline-block; margin-top: 1rem; font-size: .875rem; }
+.duo-shot { max-width: 1000px; margin-inline: auto; }
+.duo-shot img { width: 100%; border: 1px solid var(--line); border-radius: 1rem; }
+.duo-shot figcaption { display: flex; justify-content: center; flex-wrap: wrap; gap: .5rem 1.25rem; margin-top: 1rem; color: var(--muted); font-size: .875rem; text-align: center; }
+.duo-shot .text-link { font-size: .875rem; }
+.mobile-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; margin-top: 2.5rem; }
+.mobile-options > div { padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.mobile-options h3 { font-size: 1.125rem; line-height: 1.7; }
+.mobile-options p { margin-top: .6rem; color: var(--muted); font-size: 1rem; line-height: 1.9; }
+.hardware-note { margin-top: 2.5rem; padding: 1.5rem 1.75rem; background: var(--soft); border-radius: .75rem; }
+.hardware-note h3 { font-size: 1.125rem; }
+.hardware-note p { margin-top: .6rem; color: var(--muted); font-size: 1rem; line-height: 1.9; }
+.personal-section { background: #f8f7fa; }
+.personal-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; margin: 0 0 1.5rem; }
+.personal-options > div { padding-top: 1.25rem; border-top: 1px solid #ded4e4; }
+.personal-options dt { font-size: 1.125rem; font-weight: 600; line-height: 1.7; }
+.personal-options dd { margin: .6rem 0 0; color: var(--muted); font-size: 1rem; line-height: 1.9; }
+.advanced-inline-link { margin-top: 1.5rem; }
+.platform-guide-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.platform-guide-links a { display: flex; align-items: center; min-height: 64px; padding: .75rem 1.25rem; border: 1px solid var(--line); border-radius: .625rem; color: var(--purple); font-size: 1rem; text-decoration-color: #c99ad1; text-underline-offset: .3rem; }
+.platform-guide-links a:hover { background: var(--soft); }
+.advanced-guides { padding-bottom: 96px; }
+@media (max-width: 1050px) {
+  .advanced-split { grid-template-columns: 1fr; gap: 2.5rem; }
+  .advanced-section-copy { max-width: 800px; }
+  .keyboard-reference { max-width: 800px; }
+  .candidate-comparison { justify-content: flex-start; }
+  .mobile-options, .personal-options { grid-template-columns: 1fr; gap: 1.5rem; }
+}
+@media (max-width: 760px) {
+  .advanced-intro { padding-block: 48px 24px; }
+  .advanced-lead { font-size: 1rem; margin-top: 1.25rem; }
+  .advanced-contents { gap: .8rem 1.2rem; margin-top: 2rem; }
+  .advanced-contents a { font-size: .875rem; }
+  .advanced-section { padding-block: 64px; }
+  .advanced-section-copy > p:not(.eyebrow), .advanced-section-heading > p:not(.eyebrow) { font-size: 1rem; }
+  .advanced-section-heading { margin-bottom: 2rem; }
+  .keyboard-table th, .keyboard-table td { padding: .85rem .25rem; }
+  .keyboard-table thead th { font-size: .875rem; }
+  .model-stats, .model-context { grid-template-columns: 1fr; gap: 1.5rem; }
+  .model-stats dd { font-size: 3rem; }
+  .candidate-comparison { gap: 1rem; }
+  .conversion-example { gap: 1rem; }
+  .conversion-example strong { font-size: 2rem; }
+  .duo-shot img { border-radius: .625rem; }
+  .hardware-note { padding: 1.25rem; }
+  .platform-guide-links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+  .platform-guide-links a { padding-inline: 1rem; }
+}

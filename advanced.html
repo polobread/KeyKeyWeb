@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="深入認識琦琦輸入法：五種注音鍵位、Unigram 與 Bigram 共用模型、繁體轉簡體、候選窗、iPhone Duo 分離鍵盤與自訂詞管理。">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="進階功能｜琦琦輸入法">
+  <meta property="og:description" content="選熟悉的鍵位，調整鍵盤與選字習慣，了解琦琦的詞庫與跨平台功能。">
+  <title>進階功能｜琦琦輸入法</title>
+  <link rel="icon" type="image/png" href="assets/images/keykey-icon.png">
+  <link rel="apple-touch-icon" href="assets/images/keykey-icon.png">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/advanced.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="advanced-page">
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="琦琦輸入法首頁"><img src="assets/images/keykey-icon.png" width="40" height="40" alt=""><span>琦琦輸入法<small>chichi77 KeyKey</small></span></a>
+      <nav class="site-nav" aria-label="主要導覽"><a href="index.html">回首頁</a><a href="advanced.html" aria-current="page">進階功能</a><a href="#platform-guides">平台指南</a></nav>
+      <a class="button button-small header-download" href="index.html#download">下載琦琦</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="advanced-intro" aria-labelledby="advanced-title">
+      <div class="container">
+        <p class="eyebrow" data-reveal>進一步認識琦琦</p>
+        <h1 id="advanced-title" data-reveal>多一點設定，<br>讓輸入更貼近你的習慣。</h1>
+        <p class="advanced-lead" data-reveal>從熟悉的注音鍵位，到繁簡輸出、鍵盤外觀與個人詞彙。找到你在意的功能，再依裝置調整。</p>
+        <nav class="advanced-contents" aria-label="進階功能目錄">
+          <a href="#keyboards">五種注音鍵位</a><a href="#model">詞庫與組句</a><a href="#conversion">繁體轉簡體</a><a href="#candidates">候選窗</a><a href="#mobile-layout">iPhone Duo 與手機鍵盤</a><a href="#personal">自訂詞與學習</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="advanced-section" id="keyboards" aria-labelledby="keyboards-title">
+      <div class="container advanced-split">
+        <div class="advanced-section-copy" data-reveal>
+          <p class="eyebrow">注音鍵位</p>
+          <h2 id="keyboards-title">不只標準注音，<br>也有你熟悉的排列。</h2>
+          <p>好打注音與傳統注音都可選擇標準、許氏、漢語拼音、倚天與倚天 26 鍵。桌面與手機皆有對應配置。</p>
+          <p>漢語拼音使用英文字母輸入；一聲按空白，二至四聲按數字 2–4，輕聲按 5。例如 <code>ni3hao3</code> 可輸入「你好」。</p>
+          <p class="advanced-note">手機虛擬鍵盤與實體鍵盤的設定各自保存；iPhone／iPad 的實體鍵盤限琦琦 App 內的編輯器。</p>
+        </div>
+        <div class="keyboard-reference" data-reveal>
+          <table class="keyboard-table">
+            <caption>同樣輸入「你好」，可以使用不同鍵位</caption>
+            <thead><tr><th scope="col">配置</th><th scope="col">怎麼輸入</th><th scope="col">帶三聲的按鍵</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">標準</th><td>常見的注音排列</td><td><code>su3cl3</code></td></tr>
+              <tr><th scope="row">許氏</th><td>許氏排列</td><td><code>nefhwf</code></td></tr>
+              <tr><th scope="row">漢語拼音</th><td>英文字母拼音</td><td><code>ni3hao3</code></td></tr>
+              <tr><th scope="row">倚天</th><td>倚天注音排列</td><td><code>ne3hz3</code></td></tr>
+              <tr><th scope="row">倚天 26 鍵</th><td>26 個英文字母鍵</td><td><code>nejhzj</code></td></tr>
+            </tbody>
+          </table>
+          <div class="omit-example"><h3>也能試試省略聲調</h3><p>好打注音開啟「省略聲調（實驗）」後，漢語拼音可連打 <code>nihao</code>、許氏可連打 <code>nehw</code>。五種配置都支援，仍可混用聲調；此選項預設關閉。</p></div>
+          <a class="text-link" href="index.html#mobile-title">回首頁看三種輸入方式的動作比較</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="advanced-section model-section" id="model" aria-labelledby="model-title">
+      <div class="container">
+        <div class="advanced-section-heading" data-reveal><p class="eyebrow">詞庫與上下文</p><h2 id="model-title">一個字詞的讀音，<br>也連起前後文的關係。</h2><p>好打注音以字詞資料與前後搭配資訊協助組句，讓你連續輸入後，再調整需要換選的字。</p></div>
+        <dl class="model-stats" data-reveal>
+          <div><dt>Unigram · 字詞與讀音資料</dt><dd>126,199<span>筆</span></dd><dd class="model-description">記錄字詞、讀音與權重，是讀音轉成候選字詞的基礎。</dd></div>
+          <div><dt>Bigram · 前後字詞搭配資料</dt><dd>871,383<span>筆</span></dd><dd class="model-description">記錄前後字詞的搭配資訊，協助依上下文安排組句與候選。</dd></div>
+        </dl>
+        <div class="model-context" data-reveal>
+          <div><h3>六平台，共用核心與基礎詞庫</h3><p>Guanyinma（觀音嬤）是琦琦的共用輸入核心。模型以小麥注音的 MIT 授權資料為基礎，搭配 2,300 篇合成文章建立 Bigram，並以固定 131 篇文章驗證。</p></div>
+          <div><h3>模型之外，也保留你的選擇</h3><p>好打注音會學習選字習慣，也可加入自訂詞。共用基礎模型不代表個人學習資料會自動跨裝置同步。</p></div>
+        </div>
+        <p class="advanced-note">以上為目前原始碼共用模型的資料筆數，並非不重複中文字詞數，也不代表所有句子都能免選字。已安裝軟體的模型與功能以各平台提供的版本為準。</p>
+        <div class="advanced-source-links"><a class="text-link" href="https://github.com/polobread/KeyKey/blob/master/DataSource/AISyntheticBigram/smart-mandarin-model-manifest.json">模型資料來源</a><a class="text-link" href="https://github.com/polobread/KeyKey/blob/master/README.md#詞庫與限制">詞庫說明</a></div>
+      </div>
+    </section>
+
+    <section class="advanced-section" id="conversion" aria-labelledby="conversion-title">
+      <div class="container advanced-split">
+        <div class="advanced-section-copy" data-reveal>
+          <p class="eyebrow">繁體轉簡體</p><h2 id="conversion-title">用熟悉的方式打字，<br>需要時輸出簡體。</h2>
+          <p>六平台皆可使用繁轉簡。繼續使用原本的注音、倉頡或簡易，依需要開啟簡體中文輸出。</p>
+          <div class="conversion-example" role="img" aria-label="手機繁簡輸出示意：組字與候選顯示臺灣，確認後輸出台湾"><div><span>手機組字與候選</span><strong>臺灣</strong></div><span class="conversion-action">確認後</span><div><span>送到 App</span><strong lang="zh-Hans">台湾</strong></div></div>
+          <p class="advanced-note">上方為手機輸出概念示意。手機的組字與候選保留繁體，確認後才轉為簡體；各平台操作入口如下。</p>
+        </div>
+        <dl class="advanced-rows" data-reveal>
+          <div><dt>macOS</dt><dd>從右上角琦琦輸入法選單，開啟「繁體中文轉簡體」。</dd></div>
+          <div><dt>Windows</dt><dd>從工作列琦琦選單或一般設定切換簡體中文輸出。</dd></div>
+          <div><dt>iPhone／iPad、Android</dt><dd>在對應的虛擬或實體鍵盤設定中開啟「繁體中文轉簡體」；兩套設定各自保存。</dd></div>
+          <div><dt>Linux／FreeBSD</dt><dd>在 Fcitx 5 的琦琦注音設定中調整繁轉簡。</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="advanced-section candidate-section" id="candidates" aria-labelledby="candidates-title">
+      <div class="container advanced-split">
+        <div class="advanced-section-copy" data-reveal>
+          <p class="eyebrow">選字更清楚</p><h2 id="candidates-title">候選字的大小，<br>調到自己看得舒服。</h2>
+          <p>Windows 與 macOS 的候選窗可跟隨系統縮放，或固定為 70%–300%；也能選直排或橫排、調整反白色。</p>
+          <p>Linux／FreeBSD 的候選外觀由 Fcitx 與桌面面板調整。手機則可在鍵盤設定調整字體與候選底色。</p>
+          <a class="text-link" href="https://github.com/polobread/KeyKey/blob/master/docs/WINDOWS_FEATURE_GUIDE.md#候選窗大小">查看 Windows 候選窗設定</a>
+        </div>
+        <div class="candidate-comparison" aria-label="Windows 候選窗原始大小比較" data-reveal>
+          <figure><figcaption>100%</figcaption><img src="assets/images/windows-candidates-100.jpg" width="82" height="192" alt="Windows 100% 比例的直排候選清單" loading="lazy" decoding="async"><a class="text-link" href="assets/images/windows-candidates-100.jpg" aria-label="查看 100% 候選窗原圖">查看原圖</a></figure>
+          <figure><figcaption>200%</figcaption><img src="assets/images/windows-candidates-200.jpg" width="162" height="382" alt="Windows 200% 比例的同一組直排候選清單" loading="lazy" decoding="async"><a class="text-link" href="assets/images/windows-candidates-200.jpg" aria-label="查看 200% 候選窗原圖">查看原圖</a></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="advanced-section mobile-layout-section" id="mobile-layout" aria-labelledby="mobile-layout-title">
+      <div class="container">
+        <div class="advanced-section-heading" data-reveal><p class="eyebrow">手機、平板與 iPhone Duo</p><h2 id="mobile-layout-title">螢幕展開，<br>也有適合雙手的鍵盤。</h2><p>支援 iPhone Duo 內螢幕。選擇「對齊分離」，將按鍵分成左右兩區，兩側各有空白鍵；直式與橫式都能使用。</p></div>
+        <figure class="duo-shot" data-reveal><img src="assets/images/keykey-ios-v151-duo-split-landscape-simulator.png" width="2853" height="2007" alt="iPhone Duo 內螢幕橫式的琦琦分離鍵盤，左右各有注音鍵區與空白鍵" loading="lazy" decoding="async"><figcaption><span>iPhone Duo · 內螢幕橫式分離鍵盤示範</span><a class="text-link" href="assets/images/keykey-ios-v151-duo-split-landscape-simulator.png" aria-label="查看 iPhone Duo 分離鍵盤原圖">查看原圖</a></figcaption></figure>
+        <div class="mobile-options" data-reveal>
+          <div><h3>高度，自己拖到剛好</h3><p>iOS 與 Android 可拖曳鍵盤上下緣，調整高度與底部留白；直式、橫式分別保存。</p></div>
+          <div><h3>排列與字體，分開調整</h3><p>標準、對齊、對齊分離三種版面，搭配三種鍵帽間隔、四級字體，以及右側或下方的刪除鍵。</p></div>
+          <div><h3>分離版面，也適用其他裝置</h3><p>一般 iPhone、iPad、Android 手機、平板與摺疊裝置也可選用，依當下鍵盤尺寸排列。</p></div>
+        </div>
+        <div class="hardware-note" data-reveal><h3>接上實體鍵盤時</h3><p>Android 支援 USB／藍牙鍵盤，可選底部候選列、好打注音雙排或浮動候選窗；雙排與浮動窗擇一使用。iPhone／iPad 的實體鍵盤功能限琦琦 App 內編輯，完成後可複製或分享至其他 App。</p></div>
+      </div>
+    </section>
+
+    <section class="advanced-section personal-section" id="personal" aria-labelledby="personal-title">
+      <div class="container">
+        <div class="advanced-section-heading" data-reveal><p class="eyebrow">自己的詞，自己的習慣</p><h2 id="personal-title">常用詞自己加，<br>選字習慣慢慢累積。</h2><p>六平台可管理自訂詞，新增、修改或刪除常用詞彙。想重新累積好打注音的選字習慣，也能重設學習並保留自訂詞。</p></div>
+        <dl class="personal-options" data-reveal>
+          <div><dt>桌面版的資料備份</dt><dd>macOS、Windows、Linux／FreeBSD 可用 Guanyinma JSON 備份與匯入自訂詞及學習資料。</dd></div>
+          <div><dt>手機版的自訂詞交換</dt><dd>Android、iOS 可匯入與匯出自訂詞；手機不提供完整學習紀錄的跨裝置備份。</dd></div>
+          <div><dt>關聯詞來源，依需要開啟</dt><dd>選好一個字後取得接續詞建議，可挑選小麥注音與其他分類來源；這些開關不會更換好打注音的基礎模型。</dd></div>
+        </dl>
+        <p class="advanced-note">Android 的虛擬與實體鍵盤共用本機詞彙及學習；iOS 自訂詞由 App 提供，鍵盤與 App 編輯器的學習各自保存。分類詞庫由自動化整理，使用重要內容前仍請確認文字。</p>
+        <p class="advanced-inline-link"><a class="text-link" href="index.html#cangjie">使用倉頡？也能在字根打完前提前選字</a></p>
+      </div>
+    </section>
+
+    <section class="advanced-section advanced-guides" id="platform-guides" aria-labelledby="guides-title">
+      <div class="container">
+        <div class="advanced-section-heading" data-reveal><p class="eyebrow">找到實際操作的位置</p><h2 id="guides-title">接著，看你的平台指南。</h2><p>功能依各平台設定與實際提供的版本而異；圖文指南有完整的開啟方式與操作範例。</p></div>
+        <nav class="platform-guide-links" aria-label="六平台圖文指南"><a href="https://github.com/polobread/KeyKey/blob/master/WINDOWS_INSTALL.md">Windows</a><a href="https://github.com/polobread/KeyKey/blob/master/MACOS_INSTALL.md">macOS</a><a href="https://github.com/polobread/KeyKey/blob/master/IOS_INSTALL.md">iPhone／iPad</a><a href="https://github.com/polobread/KeyKey/blob/master/ANDROID_INSTALL.md">Android</a><a href="https://github.com/polobread/KeyKey/blob/master/LINUX_INSTALL.md">Linux</a><a href="https://github.com/polobread/KeyKey/blob/master/FREEBSD_INSTALL.md">FreeBSD</a></nav>
+        <div class="advanced-source-links"><a class="text-link" href="https://github.com/polobread/KeyKey/blob/master/CHANGELOG.md">完整更新紀錄</a><a class="text-link" href="index.html">回到首頁</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-top"><a class="brand" href="index.html"><img src="assets/images/keykey-icon.png" width="36" height="36" alt=""><span>琦琦輸入法<small>chichi77 KeyKey</small></span></a><nav class="footer-links" aria-label="專案資源"><a href="index.html">首頁</a><a href="advanced.html" aria-current="page">進階功能</a><a href="https://github.com/polobread/KeyKey">GitHub 原始碼</a><a href="https://github.com/polobread/KeyKey/issues">問題回報</a><a href="https://github.com/polobread/KeyKey/blob/master/LICENSING.md">授權說明</a></nav></div>
+    <div class="container footer-bottom"><p>© 2026 Chui-Ping Cheng</p><p>本軟體不是 Yahoo 官方產品，與 Yahoo 無隸屬關係，亦未獲其背書或贊助。</p></div>
+  </footer>
+</body>
+</html>
