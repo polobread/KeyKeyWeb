@@ -17,7 +17,10 @@ python3 -m http.server 8765 --bind 127.0.0.1
 ## 檔案結構
 
 ```text
-index.html          頁面內容、官方下載與指南連結
+index.html          產品首頁、官方下載與指南連結
+advanced.html       進階功能、詞庫與注音鍵位說明
+faq.html            獨立的常見問題與支持開發說明
+assets/advanced.css  進階資訊頁版面
 assets/site.css     版面、響應式樣式與視覺設計
 assets/site.js      段落的一次性入場效果
 assets/images/      產品圖示與操作截圖
@@ -39,23 +42,39 @@ FAQ 另說明一次性支持的用意：分擔 Apple Developer 年費，協助�
 
 Windows 入門段落以熟悉微軟注音／新注音的使用者為對象，區分「ㄅ／英」中英狀態與「半／全」字寬狀態，再介紹傳統注音、啟動模式、Caps Lock 與數字鍵盤選字。Caps Lock 選項預設開啟；圖片勾選狀態是使用者個人設定。數字鍵盤選字需開啟選項與 Num Lock，且候選窗已顯示；好打注音另需使用 12345678 選字按鍵。
 
+## 進階頁內容維護
+
+首頁維持入門與下載；導覽、輸入法區與頁尾連至 `advanced.html`。常見問題搬至 `faq.html`，首頁僅保留入口；三頁導覽與頁尾互相連結。Android 地球鍵／切回其他輸入法的問答依 [issue #147 維護者回覆](https://github.com/polobread/KeyKey/issues/147#issuecomment-7242409005)整理，另核對 Android 設定字串及 CHANGELOG 中的長按「設」入口。進階頁整理五種注音鍵位、共用模型、繁簡輸出、候選窗、iPhone Duo 與行動鍵盤版面、自訂詞及學習。
+
+模型筆數已唯讀核對正式 `KeyKey.db` 與 `smart-mandarin-model-manifest.json`：126,199 筆 Unigram、871,383 筆 Bigram；SHA-256 `4d6a1a8b702022d7d8b33999879f5e85276f7f31f8728f3a10cc1b4b10be4bf2`。數字代表模型資料列，並非不重複詞數或輸入正確率。模型變動時重新核對，不使用 CHANGELOG 的歷史筆數。
+
+五種鍵位表格的「你好」均明確輸入三聲：標準 `su3cl3`、許氏 `nefhwf`、漢語拼音 `ni3hao3`、倚天 `ne3hz3`、倚天 26 鍵 `nejhzj`。省略聲調的 `nihao` 與 `nehw` 另說明前提。
+
+macOS 輕按左或右 Shift 可切換中英文，預設開啟；「琦琦選單 → 偏好設定… → 一般」可關閉「單按 Shift 切換中英文」，長按或組合鍵保留原用途。
+
+macOS 的繁轉簡從右上角琦琦選單的「繁體中文轉簡體」開啟，屬內建輸出過濾器；已核對 `OpenVanillaController.mm`、`OVOFHanConvert.h` 與 `GuanyinmaMacAdapterTests.mm`。跨平台表同名設定欄的「—」不能據此推定沒有功能。候選窗 70%–300% 比例限 Windows／macOS；iOS 實體鍵盤限 App 編輯器；手機自訂詞交換不宣稱包含完整學習資料。
+
 ## 圖片來源
 
-桌面好打注音示範使用 Windows 1.5.1 與 macOS 1.3.7 截圖，倉頡提前選字示範使用 Windows 1.5.1 截圖；聲調比較使用 Android 1.5.3 模擬器的實際操作畫面。截圖版本與商店目前提供的版本分開記錄，不以圖片版號推定發布狀態。Android 比較保留完整原圖，未後製組字、讀音或候選內容。
+桌面好打注音示範使用 Windows 1.5.1 截圖與使用者提供的 macOS 1.5.3 實拍，倉頡提前選字示範使用 Windows 1.5.1 截圖；聲調比較使用 Android 1.5.3 模擬器的實際操作畫面。截圖版本與商店目前提供的版本分開記錄，不以圖片版號推定發布狀態。Android 比較保留完整原圖，未後製組字、讀音或候選內容。
 
 | 本站檔案 | 來源與用途 |
 | --- | --- |
+| `assets/images/windows-candidates-100.jpg` | 原專案 `docs/images/keykey-windows-v152-candidate-100.png`；實際檔案為 JPEG（82 × 192），僅改副檔名，位元組不變 |
+| `assets/images/windows-candidates-200.jpg` | 原專案 `docs/images/keykey-windows-v152-candidate-200.png`；實際檔案為 JPEG（162 × 382），僅改副檔名，位元組不變 |
+| `assets/images/keykey-ios-v151-duo-split-landscape-simulator.png` | 原專案同名 `docs/images/` 原圖（2853 × 2007）；iOS 1.5.1 模擬器，iPhone Duo 內螢幕橫式分離鍵盤 |
 | `assets/images/keykey-windows-general-settings.png` | 使用者於 2026-12-02 提供的 Windows 一般設定原圖（874 × 702），畫面內顯示 1.5.3；未改勾選狀態或介面文字 |
 | `assets/images/keykey-windows-v151-win06-traditional-candidates-win11.png` | 原專案同名 `docs/images/` 截圖（507 × 354）；Windows 1.5.1 傳統注音逐字選字 |
 | `assets/images/keykey-windows-v151-win07a-smart-wan-candidates-win11.png` | 原專案 `docs/images/keykey-windows-v151-win07a-smart-wan-candidates-win11.png`；Windows 1.5.1 句中選字 |
 | `assets/images/keykey-windows-v151-win09b-cangjie-candidates-win11.png` | 原專案 `docs/images/keykey-windows-v151-win09b-cangjie-candidates-win11.png`；Windows 1.5.1 倉頡輸入竹大後提前選喬 |
-| `assets/images/keykey-macos-v137-mac07-middle-candidate-apple-silicon.png` | 原專案 `docs/images/keykey-macos-v137-mac07-middle-candidate-apple-silicon.png`；macOS 1.3.7 句中選字，正確顯示「請假要去哪裡玩呢去海邊」 |
+| `assets/images/macos-smart-composition.png` | 使用者於 2026-12-02 提供的 Tart macOS 1.5.3 操作原圖（393 × 378）；以「請假要去哪裡玩呢去海邊」示範，「假」以四聲 ㄐㄧㄚˋ 輸入，圖中候選「玩」已反白 |
+| `assets/images/macos-general-settings.png` | 使用者提供的 macOS 一般偏好設定原圖（480 × 608），已勾選「單按 Shift 切換中英文」 |
 | `assets/images/android-traditional-v1.5.3.png` | Android 1.5.3 模擬器實際操作；傳統注音逐字輸入與選字 |
 | `assets/images/android-smart-tones-v1.5.3.png` | Android 1.5.3 模擬器實際操作；好打注音未開啟省略聲調 |
 | `assets/images/android-smart-omit-tones-v1.5.3.png` | Android 1.5.3 模擬器實際操作；好打注音開啟省略聲調（實驗中） |
 | `assets/images/keykey-icon.png` | 原專案 `Source/Loaders/iOS-Keyboard/ContainerApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png`（1024 × 1024） |
 
-macOS 1.3.7 圖片的實拍環境與版本核對見原專案 `docs/CROSS_PLATFORM_SCREENSHOT_PLAN.md` 的 MAC-07a／MAC-06a 紀錄。桌面圖片以原始像素尺寸呈現，窄螢幕等比例縮放；每張操作截圖均提供「查看原圖」連結。
+兩張 macOS 圖片均直接使用使用者提供的原檔，沒有裁切、放大或改寫圖片文字。Mac 一般設定與 Shift 說明放在進階頁的獨立段落，首頁亦提供入口。桌面圖片以原始像素尺寸呈現，窄螢幕等比例縮放；每張操作截圖均提供「查看原圖」連結。
 
 三張 Android 示範使用同一句「請假要去哪裡玩呢去海邊」，分別比較傳統注音、好打注音未開啟省略聲調、好打注音開啟省略聲調（實驗中）。
 
