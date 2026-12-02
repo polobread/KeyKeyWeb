@@ -414,9 +414,9 @@ h3 { font-weight: 650; }
 .desktop-benefits li { display: grid; gap: .35rem; }
 .desktop-benefits strong { font-size: 1.0625rem; font-weight: 600; }
 .desktop-benefits span { color: var(--muted); font-size: 1rem; }
-.desktop-gallery { display: grid; grid-template-columns: minmax(0, 529px) minmax(0, 619px); justify-content: center; gap: 1.5rem; align-items: start; }
+.desktop-gallery { display: grid; grid-template-columns: minmax(0, 529px) minmax(0, 415px); justify-content: center; gap: 1.5rem; align-items: start; }
 .desktop-gallery .desktop-shot { width: 100%; max-width: none; justify-self: stretch; }
-.desktop-gallery .desktop-shot-surface { min-height: 521px; padding: 10px; align-items: center; border-radius: .875rem; }
+.desktop-gallery .desktop-shot-surface { min-height: 400px; padding: 10px; align-items: center; border-radius: .875rem; }
 .desktop-shot-surface img { width: auto; }
 .desktop-gallery .desktop-shot figcaption, .cangjie-shot figcaption { display: flex; align-items: baseline; justify-content: center; flex-wrap: wrap; gap: .5rem 1rem; padding-inline: .25rem; font-size: .875rem; text-align: center; }
 .screenshot-links { display: inline-flex; flex-wrap: wrap; gap: .6rem 1rem; }
@@ -438,7 +438,7 @@ h3 { font-weight: 650; }
 .cangjie-shot { width: 100%; max-width: 565px; }
 .cangjie-shot .desktop-shot-surface { align-items: center; }
 @media (max-width: 1259px) {
-  .desktop-gallery { grid-template-columns: minmax(0, 619px); }
+  .desktop-gallery { grid-template-columns: minmax(0, 529px); }
   .desktop-gallery .desktop-shot-surface { min-height: 0; }
   .cangjie-layout { grid-template-columns: 1fr; gap: 2.5rem; }
   .cangjie-layout .showcase-copy { max-width: 800px; }
@@ -522,3 +522,6 @@ h3 { font-weight: 650; }
   .faq-page-intro > p:not(.eyebrow) { font-size: 1rem; }
   .faq-page-help { padding-top: 2.5rem; }
 }
+
+.mac-shortcut-note { margin-top: 1rem; color: var(--muted); font-size: 1rem; line-height: 1.8; text-align: center; }
+.mac-shortcut-note strong { color: var(--ink); font-weight: 600; }

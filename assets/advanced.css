@@ -100,3 +100,9 @@
   .platform-guide-links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
   .platform-guide-links a { padding-inline: 1rem; }
 }
+
+.advanced-page kbd { font: inherit; }
+.mac-settings-shot { width: 100%; max-width: 502px; justify-self: center; }
+.mac-settings-shot .desktop-shot-surface { padding: 10px; border-radius: .875rem; }
+.mac-settings-shot figcaption { display: flex; justify-content: center; flex-wrap: wrap; gap: .5rem 1rem; font-size: .875rem; }
+.mac-settings-shot figcaption .text-link { font-size: .875rem; }
