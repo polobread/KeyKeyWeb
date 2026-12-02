@@ -1,5 +1,4 @@
 /* Additional reading, with the same static product design as the homepage. */
-.site-nav a[aria-current="page"] { color: var(--purple); font-weight: 600; }
 .advanced-intro { padding-block: 80px 48px; background: linear-gradient(180deg, #fcf9fe, #fff); }
 .advanced-intro h1 { max-width: 920px; }
 .advanced-lead { max-width: 750px; margin-top: 1.5rem; color: var(--muted); font-size: 1.125rem; line-height: 1.95; }

@@ -19,6 +19,7 @@ python3 -m http.server 8765 --bind 127.0.0.1
 ```text
 index.html          產品首頁、官方下載與指南連結
 advanced.html       進階功能、詞庫與注音鍵位說明
+faq.html            獨立的常見問題與支持開發說明
 assets/advanced.css  進階資訊頁版面
 assets/site.css     版面、響應式樣式與視覺設計
 assets/site.js      段落的一次性入場效果
@@ -43,7 +44,7 @@ Windows 入門段落以熟悉微軟注音／新注音的使用者為對象，區
 
 ## 進階頁內容維護
 
-首頁維持入門與下載；導覽、輸入法區與頁尾連至 `advanced.html`。進階頁整理五種注音鍵位、共用模型、繁簡輸出、候選窗、iPhone Duo 與行動鍵盤版面、自訂詞及學習。
+首頁維持入門與下載；導覽、輸入法區與頁尾連至 `advanced.html`。常見問題搬至 `faq.html`，首頁僅保留入口；三頁導覽與頁尾互相連結。Android 地球鍵／切回其他輸入法的問答依 [issue #147 維護者回覆](https://github.com/polobread/KeyKey/issues/147#issuecomment-7242409005)整理，另核對 Android 設定字串及 CHANGELOG 中的長按「設」入口。進階頁整理五種注音鍵位、共用模型、繁簡輸出、候選窗、iPhone Duo 與行動鍵盤版面、自訂詞及學習。
 
 模型筆數已唯讀核對正式 `KeyKey.db` 與 `smart-mandarin-model-manifest.json`：126,199 筆 Unigram、871,383 筆 Bigram；SHA-256 `4d6a1a8b702022d7d8b33999879f5e85276f7f31f8728f3a10cc1b4b10be4bf2`。數字代表模型資料列，並非不重複詞數或輸入正確率。模型變動時重新核對，不使用 CHANGELOG 的歷史筆數。
 

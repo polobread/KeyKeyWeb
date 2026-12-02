@@ -497,3 +497,28 @@ h3 { font-weight: 650; }
   .site-nav { column-gap: .75rem; row-gap: .25rem; flex-wrap: wrap; }
   .site-nav a { font-size: .875rem; }
 }
+
+/* Dedicated FAQ page; the homepage keeps one concise entry point. */
+.site-nav a[aria-current="page"] { color: var(--purple); font-weight: 600; }
+.faq-preview { padding-block: 72px; border-top: 1px solid var(--line); }
+.faq-preview-layout { display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+.faq-preview h2 { font-size: clamp(1.75rem, 3vw, 2.25rem); }
+.faq-preview p:not(.eyebrow) { margin-top: .75rem; color: var(--muted); font-size: 1rem; line-height: 1.9; }
+.faq-preview .button { flex: 0 0 auto; }
+.faq-page-main { padding-block: 72px 88px; }
+.faq-page-intro { max-width: 900px; margin-bottom: 3rem; }
+.faq-page-intro > p:not(.eyebrow) { max-width: 760px; margin-top: 1.25rem; color: var(--muted); font-size: 1.0625rem; line-height: 1.95; }
+.faq-page-content { max-width: 900px; }
+.faq-page-content .faq-list dd a { color: var(--purple); text-underline-offset: .3rem; text-decoration-color: #c99ad1; }
+.faq-page-help { padding-top: 3rem; }
+.faq-page-help h2 { font-size: 1.75rem; }
+.faq-page-help > p { margin-top: 1rem; color: var(--muted); font-size: 1rem; line-height: 1.9; }
+@media (max-width: 760px) {
+  .faq-preview { padding-block: 56px; }
+  .faq-preview-layout { flex-direction: column; align-items: flex-start; }
+  .faq-preview .button { align-self: flex-start; }
+  .faq-page-main { padding-block: 48px 64px; }
+  .faq-page-intro { margin-bottom: 2.5rem; }
+  .faq-page-intro > p:not(.eyebrow) { font-size: 1rem; }
+  .faq-page-help { padding-top: 2.5rem; }
+}
