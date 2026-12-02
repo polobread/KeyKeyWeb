@@ -20,6 +20,7 @@ python3 -m http.server 8765 --bind 127.0.0.1
 index.html          產品首頁、官方下載與指南連結
 advanced.html       進階功能、詞庫與注音鍵位說明
 faq.html            獨立的常見問題與支持開發說明
+about.html          站內開發初衷與專案故事
 assets/advanced.css  進階資訊頁版面
 assets/site.css     版面、響應式樣式與視覺設計
 assets/site.js      段落的一次性入場效果
@@ -95,3 +96,5 @@ macOS 的繁轉簡從右上角琦琦選單的「繁體中文轉簡體」開啟�
 本句好打注音未開省略比傳統少 2 次；開啟省略比傳統少 13 次，比未開省略少 11 次。此為同一句在這次設定與操作下的實測結果，不是理論最低動作數，也不代表所有句子均能節省相同次數。
 
 使用產品圖示與名稱不表示軟體授權授予商標、品牌或背書權利。軟體與資料的授權範圍請參閱[原專案授權說明](https://github.com/polobread/KeyKey/blob/master/LICENSING.md)。琦琦輸入法不是 Yahoo 官方產品，與 Yahoo 無隸屬關係。
+
+開發初衷入口使用站內 `about.html`，內容依原專案 README 的開發初衷整理。入口不依賴 GitHub 的中文標題錨點，頁內 ID 亦使用英文；GitHub 專案連結保留為選讀來源。
