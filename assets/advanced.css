@@ -106,3 +106,17 @@
 .mac-settings-shot .desktop-shot-surface { padding: 10px; border-radius: .875rem; }
 .mac-settings-shot figcaption { display: flex; justify-content: center; flex-wrap: wrap; gap: .5rem 1rem; font-size: .875rem; }
 .mac-settings-shot figcaption .text-link { font-size: .875rem; }
+
+.compatibility-table { width: 100%; border-collapse: collapse; font-size: 1rem; line-height: 1.9; }
+.compatibility-table caption { margin-bottom: 1rem; text-align: left; font-weight: 600; }
+.compatibility-table th, .compatibility-table td { padding: 1.25rem 1rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.compatibility-table th:first-child { width: 24%; padding-left: 0; }
+.compatibility-table thead th { color: var(--muted); font-size: .875rem; font-weight: 500; }
+.compatibility-table tbody td { color: var(--muted); }
+.switch-steps { margin-block: 1rem; padding-left: 1.5rem; color: var(--muted); line-height: 1.9; }
+.switch-steps li + li { margin-top: .5rem; }
+@media (max-width: 760px) {
+  .compatibility-table { font-size: .9375rem; }
+  .compatibility-table th, .compatibility-table td { padding: 1rem .5rem; }
+  .compatibility-table th:first-child { width: 28%; }
+}

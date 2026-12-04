@@ -525,3 +525,7 @@ h3 { font-weight: 650; }
 
 .mac-shortcut-note { margin-top: 1rem; color: var(--muted); font-size: 1rem; line-height: 1.8; text-align: center; }
 .mac-shortcut-note strong { color: var(--ink); font-weight: 600; }
+
+/* A compact entry for people moving from Yahoo! KeyKey. */
+.yahoo-promo { background: var(--soft); border-top: 0; border-bottom: 1px solid var(--line); }
+.yahoo-promo .faq-preview-layout > div { max-width: 800px; }

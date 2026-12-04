@@ -55,6 +55,12 @@ macOS 輕按左或右 Shift 可切換中英文，預設開啟；「琦琦選單 
 
 macOS 的繁轉簡從右上角琦琦選單的「繁體中文轉簡體」開啟，屬內建輸出過濾器；已核對 `OpenVanillaController.mm`、`OVOFHanConvert.h` 與 `GuanyinmaMacAdapterTests.mm`。跨平台表同名設定欄的「—」不能據此推定沒有功能。候選窗 70%–300% 比例限 Windows／macOS；iOS 實體鍵盤限 App 編輯器；手機自訂詞交換不宣稱包含完整學習資料。
 
+## 奇摩輸入法轉用說明
+
+首頁新增給原 Yahoo! 奇摩輸入法（Yahoo! KeyKey）使用者的轉用入口，詳細相容範圍放在 `advanced.html#yahoo-keykey`，FAQ 另提供簡短問答。說明依原專案 README、macOS／Windows 安裝指南與 `docs/GUANYINMA_MACOS_ADAPTER.md` 整理：琦琦為開源現代化分支，保留四種輸入方式與五種注音配置；好打注音模型並未使用 Yahoo 未釋出的中研院語料，不承諾候選排序相同。
+
+資料相容僅明列 macOS 支援的 `MJSR version 1.0.0` 手動匯入，不推定任意 Yahoo Windows 舊版資料皆能匯入，也不宣稱自動繼承設定或全部學習。原始備份應保留；桌面安裝及升級流程以各平台指南為準。
+
 ## 圖片來源
 
 桌面好打注音示範使用 Windows 1.5.1 截圖與使用者提供的 macOS 1.5.3 實拍，倉頡提前選字示範使用 Windows 1.5.1 截圖；聲調比較使用 Android 1.5.3 模擬器的實際操作畫面。截圖版本與商店目前提供的版本分開記錄，不以圖片版號推定發布狀態。Android 比較保留完整原圖，未後製組字、讀音或候選內容。
