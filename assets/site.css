@@ -530,13 +530,17 @@ h3 { font-weight: 650; }
 .yahoo-promo { background: var(--soft); border-top: 0; border-bottom: 1px solid var(--line); }
 .yahoo-promo .faq-preview-layout > div { max-width: 800px; }
 
-.yahoo-feature-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 2.5rem; margin: 2.5rem 0 0; padding: 0; list-style: none; }
-.yahoo-feature-list li { padding-top: 1.25rem; border-top: 1px solid #ded4e4; }
-.yahoo-feature-list li:last-child { grid-column: 1 / -1; }
-.yahoo-feature-list strong { font-size: 1.125rem; font-weight: 600; }
-.yahoo-promo .yahoo-feature-list p { margin-top: .5rem; }
+.switch-feature-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 2.5rem; margin: 2.5rem 0 0; padding: 0; list-style: none; }
+.switch-feature-list li { padding-top: 1.25rem; border-top: 1px solid #ded4e4; }
+.switch-feature-list li:last-child { grid-column: 1 / -1; }
+.switch-feature-list strong { font-size: 1.125rem; font-weight: 600; }
+.switch-feature-list p { margin-top: .5rem; color: var(--muted); font-size: 1rem; line-height: 1.9; }
 .yahoo-promo .yahoo-compatibility-note { margin-top: 2rem; font-size: .875rem; }
 @media (max-width: 760px) {
-  .yahoo-feature-list { grid-template-columns: 1fr; gap: 1.25rem; margin-top: 2rem; }
-  .yahoo-feature-list strong { font-size: 1.0625rem; }
+  .switch-feature-list { grid-template-columns: 1fr; gap: 1.25rem; margin-top: 2rem; }
+  .switch-feature-list strong { font-size: 1.0625rem; }
 }
+
+.windows-feature-list { margin-block: 0 1.75rem; }
+.windows-association-note { margin-bottom: 3rem; padding: 1.25rem 1.5rem; border-radius: .75rem; background: var(--soft); color: var(--muted); font-size: .9375rem; line-height: 1.9; }
+.windows-association-note strong { color: var(--ink); }
