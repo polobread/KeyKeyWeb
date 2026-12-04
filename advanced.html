@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="深入認識琦琦輸入法：五種注音鍵位、Unigram 與 Bigram 共用模型、繁體轉簡體、候選窗、iPhone Duo 分離鍵盤與自訂詞管理。">
+  <meta name="description" content="深入認識琦琦輸入法：從 Yahoo! 奇摩輸入法轉用的相容說明、五種注音鍵位、Unigram 與 Bigram 共用模型、繁體轉簡體、候選窗、iPhone Duo 分離鍵盤與自訂詞管理。">
   <meta name="theme-color" content="#ffffff">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_TW">
@@ -32,8 +32,38 @@
         <h1 id="advanced-title" data-reveal>多一點設定，<br>讓輸入更貼近你的習慣。</h1>
         <p class="advanced-lead" data-reveal>從熟悉的注音鍵位，到繁簡輸出、鍵盤外觀與個人詞彙。找到你在意的功能，再依裝置調整。</p>
         <nav class="advanced-contents" aria-label="進階功能目錄">
-          <a href="#keyboards">五種注音鍵位</a><a href="#mac-settings">Mac 中英切換</a><a href="#model">詞庫與組句</a><a href="#conversion">繁體轉簡體</a><a href="#candidates">候選窗</a><a href="#mobile-layout">iPhone Duo 與手機鍵盤</a><a href="#personal">自訂詞與學習</a>
+          <a href="#yahoo-keykey">奇摩使用者轉用指南</a><a href="#keyboards">五種注音鍵位</a><a href="#mac-settings">Mac 中英切換</a><a href="#model">詞庫與組句</a><a href="#conversion">繁體轉簡體</a><a href="#candidates">候選窗</a><a href="#mobile-layout">iPhone Duo 與手機鍵盤</a><a href="#personal">自訂詞與學習</a>
         </nav>
+      </div>
+    </section>
+
+    <section class="advanced-section" id="yahoo-keykey" aria-labelledby="yahoo-title">
+      <div class="container">
+        <div class="advanced-section-heading" data-reveal>
+          <p class="eyebrow">從 Yahoo! 奇摩輸入法，開始使用琦琦</p>
+          <h2 id="yahoo-title">熟悉的手感，<br>在新裝置上接著用。</h2>
+          <p>如果你習慣原 Yahoo! 奇摩輸入法（簡稱「奇摩輸入法」，英文名 Yahoo! KeyKey），可以安裝琦琦輸入法，選擇熟悉的輸入方式與鍵位。琦琦以原專案開放原始碼為基礎持續開發，目前支援六大平台。</p>
+        </div>
+        <table class="compatibility-table" data-reveal>
+          <caption>轉用前，先了解相容範圍</caption>
+          <thead><tr><th scope="col">你在意的習慣</th><th scope="col">琦琦如何延續</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">輸入方式與鍵位</th><td>提供好打注音、傳統注音、倉頡與簡易。注音可選標準、許氏、漢語拼音、倚天或倚天 26 鍵，依原本習慣選擇。</td></tr>
+            <tr><th scope="row">中英切換與選字</th><td>可延續整句組字、句中改字或逐字選字的方式；macOS 也能輕按 Shift 切換中英文。快捷鍵、候選窗及設定入口依平台而異，安裝後請重新確認。</td></tr>
+            <tr><th scope="row">詞庫與候選排序</th><td>好打注音採用以小麥注音資料為基礎的共用模型，未使用 Yahoo 當年未釋出的中研院語料。同一句話的首選字、斷詞與候選順序可能和原版不同，仍可選字及累積學習。</td></tr>
+            <tr><th scope="row">舊自訂詞與學習資料</th><td>資料不會自動搬移。macOS 提供舊 <code>MJSR version 1.0.0</code> 封存格式的手動匯入，入口在「偏好設定… → 詞彙管理」；可還原的內容依備份實際包含的資料而定。其他舊格式及 Windows 原 Yahoo 版資料，請先確認匯入支援範圍，不保證所有格式都能沿用。</td></tr>
+          </tbody>
+        </table>
+        <div class="hardware-note" data-reveal>
+          <h3>開始使用，先做這三步</h3>
+          <ol class="switch-steps">
+            <li>先用原輸入法備份自訂詞與學習資料，保留原始檔。</li>
+            <li>下載對應平台的琦琦，依安裝指南加入或啟用輸入法；Windows、macOS 完成後請登出再登入。</li>
+            <li>在系統輸入法選單選擇「琦琦輸入法」，調整鍵位與常用設定；需要匯入舊資料時，再依支援格式操作。</li>
+          </ol>
+          <p>琦琦是獨立維護的專案，並非 Yahoo 官方改名或自動升級。各平台的操作、設定與資料格式有差異；相容指的是可延續熟悉的使用方式，並不代表所有功能與舊資料完全一致。</p>
+        </div>
+        <div class="advanced-source-links"><a class="text-link" href="index.html#download">下載與安裝指南</a><a class="text-link" href="#keyboards">選擇注音鍵位</a><a class="text-link" href="https://github.com/polobread/KeyKey/blob/master/MACOS_INSTALL.md">macOS 詞彙管理指南</a></div>
       </div>
     </section>
 
