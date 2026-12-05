@@ -63,7 +63,7 @@ macOS 的繁轉簡從右上角琦琦選單的「繁體中文轉簡體」開啟�
 
 ## 圖片來源
 
-桌面好打注音示範使用 Windows 1.5.1 截圖與使用者提供的 macOS 1.5.3 實拍，倉頡提前選字示範使用 Windows 1.5.1 截圖；聲調比較使用 Android 1.5.3 模擬器的實際操作畫面。截圖版本與商店目前提供的版本分開記錄，不以圖片版號推定發布狀態。Android 比較保留完整原圖，未後製組字、讀音或候選內容。
+桌面好打注音示範使用 Windows 1.5.1 截圖與使用者提供的 macOS 1.5.3 實拍，倉頡提前選字示範使用 Windows 1.5.1 截圖；聲調比較使用使用者於 2026-12-06 提供的 Android 1.5.5 虛擬鍵盤操作原圖。截圖版本與商店目前提供的版本分開記錄，不以圖片版號推定發布狀態。Android 比較保留完整原圖，未後製組字、讀音或候選內容。
 
 | 本站檔案 | 來源與用途 |
 | --- | --- |
@@ -76,18 +76,20 @@ macOS 的繁轉簡從右上角琦琦選單的「繁體中文轉簡體」開啟�
 | `assets/images/keykey-windows-v151-win09b-cangjie-candidates-win11.png` | 原專案 `docs/images/keykey-windows-v151-win09b-cangjie-candidates-win11.png`；Windows 1.5.1 倉頡輸入竹大後提前選喬 |
 | `assets/images/macos-smart-composition.png` | 使用者於 2026-12-02 提供的 Tart macOS 1.5.3 操作原圖（393 × 378）；以「請假要去哪裡玩呢去海邊」示範，「假」以四聲 ㄐㄧㄚˋ 輸入，圖中候選「玩」已反白 |
 | `assets/images/macos-general-settings.png` | 使用者提供的 macOS 一般偏好設定原圖（480 × 608），已勾選「單按 Shift 切換中英文」 |
-| `assets/images/android-traditional-v1.5.3.png` | Android 1.5.3 模擬器實際操作；傳統注音逐字輸入與選字 |
-| `assets/images/android-smart-tones-v1.5.3.png` | Android 1.5.3 模擬器實際操作；好打注音未開啟省略聲調 |
-| `assets/images/android-smart-omit-tones-v1.5.3.png` | Android 1.5.3 模擬器實際操作；好打注音開啟省略聲調（實驗中） |
+| `assets/images/android-traditional-v1.5.5.jpg` | 使用者提供的 Android 1.5.5 虛擬鍵盤原圖（570 × 1280）；傳統注音逐字輸入與選字 |
+| `assets/images/android-smart-tones-v1.5.5.jpg` | 使用者提供的 Android 1.5.5 虛擬鍵盤原圖（570 × 1280）；好打注音未開啟省略聲調 |
+| `assets/images/android-smart-omit-tones-v1.5.5.jpg` | 使用者提供的 Android 1.5.5 虛擬鍵盤原圖（570 × 1280）；好打注音開啟省略聲調（實驗中） |
 | `assets/images/keykey-icon.png` | 原專案 `Source/Loaders/iOS-Keyboard/ContainerApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png`（1024 × 1024） |
 
 兩張 macOS 圖片均直接使用使用者提供的原檔，沒有裁切、放大或改寫圖片文字。Mac 一般設定與 Shift 說明放在進階頁的獨立段落，首頁亦提供入口。桌面圖片以原始像素尺寸呈現，窄螢幕等比例縮放；每張操作截圖均提供「查看原圖」連結。
 
 三張 Android 示範使用同一句「請假要去哪裡玩呢去海邊」，分別比較傳統注音、好打注音未開啟省略聲調、好打注音開啟省略聲調（實驗中）。
 
-拍攝來源為 KeyKey 提交 `efa6ea075b26acad8ef883ff2e6a99bab2580d2d` 建置的 Android 1.5.3（versionCode `1005003`），以 `assembleDebug` 建置，使用 Pixel 9 Pro XL 模擬器／Android API 37、觸控鍵盤、無外接鍵盤。三張完整截圖皆為 1344 × 2992，拍攝於最後確認前；計次已包含隨後 1 次 Enter 確認。這是本機來源建置的實拍，不代表商店已上架 1.5.3。
+目前三張圖片均為使用者提供的完整原檔（570 × 1280），依序對應附件 `2440.png`、`2441.png`、`2442.png`；附件實際格式為 JPEG，只更名為 `.jpg` 保存，位元組不變，未裁切或重繪內容。舊版 1.5.3 圖片保留作歷史素材，首頁與「查看原圖」連結均改用 1.5.5。
 
 ## 本句操作動作比較
+
+下表沿用 Android 1.5.3 的既有實測，未以這次提供的 1.5.5 截圖重新量測操作次數。原實測來源為 KeyKey 提交 `efa6ea075b26acad8ef883ff2e6a99bab2580d2d` 的 `assembleDebug` 建置（versionCode `1005003`），環境為 Pixel 9 Pro XL 模擬器／Android API 37、觸控鍵盤、無外接鍵盤。計次包含最後 1 次 Enter 確認。
 
 每組開始前皆清空學習資料，從空白欄位輸入到 App 完整確認「請假要去哪裡玩呢去海邊」，最後文字均與示範句一致。
 
