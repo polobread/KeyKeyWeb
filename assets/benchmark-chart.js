@@ -3,14 +3,23 @@
   const data = JSON.parse(document.querySelector("#benchmark-chart-data").textContent);
   const controls = chart.querySelector("form");
   const plot = chart.querySelector(".benchmark-chart-plot");
+  const metric = controls.elements["chart-metric"];
   const picker = controls.elements["chart-system"];
   const detail = chart.querySelector(".benchmark-chart-detail");
+  const yAxis = chart.querySelector("[data-chart-axis-y]");
+  const accuracyFilters = controls.querySelectorAll("[data-chart-accuracy-filter]");
+  const cerScope = controls.querySelector("[data-chart-cer-scope]");
+  const accuracyDetails = detail.querySelectorAll("[data-chart-accuracy-detail]");
+  const cerDetail = detail.querySelector("[data-chart-cer-detail]");
   const number = new Intl.NumberFormat("zh-TW");
   const percent = new Intl.NumberFormat("zh-TW", {
     style: "percent", minimumFractionDigits: 1, maximumFractionDigits: 1,
   });
+  const precisePercent = new Intl.NumberFormat("zh-TW", {
+    style: "percent", minimumFractionDigits: 2, maximumFractionDigits: 2,
+  });
   const xPosition = (memory) => 100 * Math.log10(memory / 10) / Math.log10(300);
-  const yPosition = (accuracy) => 100 * (1 - accuracy) / .55;
+  const yPosition = (rate, minimum) => 100 * (1 - rate) / (1 - minimum);
 
   function addTick(axis, value, position, compact = false) {
     const tick = document.createElement("span");
@@ -23,14 +32,18 @@
     tick.append(label);
     tick.setAttribute("aria-hidden", "true");
     plot.append(tick);
+    return tick;
   }
 
   for (const value of [10, 20, 50, 100, 200, 500, 1000, 2000]) {
     addTick("x", value, xPosition(value), [20, 200, 1000].includes(value));
   }
-  for (const value of [45, 50, 60, 70, 80, 90, 100]) {
-    addTick("y", value, yPosition(value / 100), value === 45);
-  }
+  const accuracyMinimum = .45;
+  const cerMinimum = .8;
+  const accuracyTicks = [45, 50, 60, 70, 80, 90, 100].map((value) =>
+    addTick("y", value, yPosition(value / 100, accuracyMinimum)));
+  const cerTicks = [80, 85, 90, 95, 100].map((value) =>
+    addTick("y", value, yPosition(value / 100, cerMinimum)));
 
   const points = data.systems.map((system) => {
     const option = document.createElement("option");
@@ -50,12 +63,36 @@
     label.setAttribute("aria-hidden", "true");
     plot.append(button, label);
 
-    button.addEventListener("click", () => {
-      picker.value = system.id;
+    let touchPosition;
+    button.addEventListener("pointerup", (event) => {
+      // Mobile browsers can move the synthesized click toward the button's center.
+      touchPosition = event.pointerType === "touch" ? event : null;
+    });
+    button.addEventListener("click", (event) => {
+      // The larger hit areas overlap when the CER points are close together.
+      const pointer = touchPosition ?? event;
+      touchPosition = null;
+      picker.value = event.detail > 0 && metric.value === "cer" ? nearestPoint(pointer) : system.id;
       render();
     });
     return { system, button, label };
   });
+
+  function nearestPoint(event) {
+    let nearest = points[0];
+    let shortestDistance = Infinity;
+    for (const point of points) {
+      const bounds = point.button.getBoundingClientRect();
+      const dx = event.clientX - (bounds.left + bounds.width / 2);
+      const dy = event.clientY - (bounds.top + bounds.height / 2);
+      const distance = dx * dx + dy * dy;
+      if (distance < shortestDistance) {
+        nearest = point;
+        shortestDistance = distance;
+      }
+    }
+    return nearest.system.id;
+  }
 
   function intersects(a, b) {
     const gap = 4;
@@ -102,21 +139,33 @@
   }
 
   function render() {
-    const condition = controls.elements["chart-condition"].value;
-    const corpus = controls.elements["chart-corpus"].value;
+    const showCer = metric.value === "cer";
+    const metricName = showCer ? "100% − CER" : "整句正確率";
+    const format = showCer ? precisePercent : percent;
+    const minimum = showCer ? cerMinimum : accuracyMinimum;
+    const condition = showCer ? "primary" : controls.elements["chart-condition"].value;
+    const corpus = showCer ? "all" : controls.elements["chart-corpus"].value;
     const conditionName = data.conditions[condition];
     const { name: corpusName, count } = data.corpora[corpus];
     const selected = picker.value;
+    yAxis.textContent = `${metricName}（%）`;
+    accuracyTicks.forEach((tick) => { tick.hidden = showCer; });
+    cerTicks.forEach((tick) => { tick.hidden = !showCer; });
+    accuracyFilters.forEach((filter) => { filter.hidden = showCer; });
+    cerScope.hidden = !showCer;
+    accuracyDetails.forEach((row) => { row.hidden = showCer; });
+    cerDetail.hidden = !showCer;
+
     for (const point of points) {
       const { system, button, label } = point;
       const correct = system.correct[condition][corpus];
-      const accuracy = correct / count;
-      const rate = percent.format(accuracy);
+      const value = showCer ? 1 - system.primaryCer : correct / count;
+      const rate = format.format(value);
       point.x = xPosition(system.footprint / 10);
-      point.y = yPosition(accuracy);
+      point.y = yPosition(value, minimum);
       button.style.top = `${point.y}%`;
       button.setAttribute("aria-pressed", String(system.id === selected));
-      button.setAttribute("aria-label", `${system.name}，整句正確率 ${rate}，峰值 Footprint ${(system.footprint / 10).toFixed(1)} MiB`);
+      button.setAttribute("aria-label", `${system.name}，${metricName} ${rate}，峰值 Footprint ${(system.footprint / 10).toFixed(1)} MiB`);
       label.classList.toggle("benchmark-chart-label-active", system.id === selected);
       label.textContent = `${system.name} ${rate}`;
       if (system.id !== selected) continue;
@@ -126,6 +175,7 @@
       detail.querySelector("[data-chart-rate]").textContent = rate;
       detail.querySelector("[data-chart-correct]").textContent = `${number.format(correct)}／${number.format(count)}`;
       detail.querySelector("[data-chart-errors]").textContent = number.format(count - correct);
+      detail.querySelector("[data-chart-cer]").textContent = precisePercent.format(system.primaryCer);
       detail.querySelector("[data-chart-memory]").textContent = `${(system.footprint / 10).toFixed(1)} MiB`;
       detail.querySelector("[data-chart-source]").textContent = system.id === "keykey" ? "本機實測" : "Project Key 原報告";
     }
@@ -134,6 +184,7 @@
 
   controls.addEventListener("change", render);
   controls.addEventListener("submit", (event) => event.preventDefault());
+  metric.value = "accuracy";
   picker.value = "keykey";
   chart.hidden = false;
   document.querySelector("[data-benchmark-chart-link]").hidden = false;

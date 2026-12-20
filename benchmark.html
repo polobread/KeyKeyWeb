@@ -66,10 +66,17 @@
 
     <div class="container benchmark-body">
       <section class="benchmark-section benchmark-chart-section" id="benchmark-scatter" aria-labelledby="benchmark-chart-title" hidden>
-        <h2 id="benchmark-chart-title">正確率與記憶體</h2>
-        <p>在 12 套輸入法之間查看整句正確率與記憶體。切換條件或語料後，點選圖上的輸入法即可查看明細。</p>
+        <h2 id="benchmark-chart-title">輸入表現與記憶體</h2>
+        <p>比較 12 套輸入法的整句正確率、100% − CER 與記憶體。點選圖上的輸入法可查看明細。</p>
         <form class="benchmark-chart-controls">
           <fieldset>
+            <legend>指標</legend>
+            <div class="benchmark-chart-options">
+              <label><input type="radio" name="chart-metric" value="accuracy" checked><span>整句正確率</span></label>
+              <label><input type="radio" name="chart-metric" value="cer"><span>100% − CER</span></label>
+            </div>
+          </fieldset>
+          <fieldset data-chart-accuracy-filter>
             <legend>輸入條件</legend>
             <div class="benchmark-chart-options">
               <label><input type="radio" name="chart-condition" value="primary" checked><span>主條件</span></label>
@@ -77,7 +84,7 @@
               <label><input type="radio" name="chart-condition" value="typed"><span>打字習慣</span></label>
             </div>
           </fieldset>
-          <fieldset>
+          <fieldset data-chart-accuracy-filter>
             <legend>語料</legend>
             <div class="benchmark-chart-options">
               <label><input type="radio" name="chart-corpus" value="all" checked><span>全部 5,700</span></label>
@@ -85,11 +92,12 @@
               <label><input type="radio" name="chart-corpus" value="written"><span>生成 4,500</span></label>
             </div>
           </fieldset>
+          <p class="benchmark-chart-scope" data-chart-cer-scope hidden>100% − CER 僅提供主條件的全部 5,700 句。</p>
           <label class="benchmark-chart-picker">查看輸入法<select name="chart-system"></select></label>
         </form>
         <div class="benchmark-chart-view">
           <figure class="benchmark-chart-figure" aria-labelledby="benchmark-chart-title" aria-describedby="benchmark-chart-method">
-            <figcaption class="benchmark-chart-axis">整句正確率（%）</figcaption>
+            <figcaption class="benchmark-chart-axis" data-chart-axis-y>整句正確率（%）</figcaption>
             <div class="benchmark-chart-plot" role="group" aria-label="輸入法散點，可點選"></div>
             <div class="benchmark-chart-axis benchmark-chart-axis-x">主條件峰值 Footprint（MiB，對數刻度）</div>
           </figure>
@@ -98,8 +106,9 @@
             <p data-chart-case></p>
             <strong data-chart-rate></strong>
             <dl>
-              <div><dt>正確句數</dt><dd data-chart-correct></dd></div>
-              <div><dt>錯誤句數</dt><dd data-chart-errors></dd></div>
+              <div data-chart-accuracy-detail><dt>正確句數</dt><dd data-chart-correct></dd></div>
+              <div data-chart-accuracy-detail><dt>錯誤句數</dt><dd data-chart-errors></dd></div>
+              <div data-chart-cer-detail hidden><dt>字元錯誤率（CER）</dt><dd data-chart-cer></dd></div>
               <div><dt>峰值 Footprint</dt><dd data-chart-memory></dd></div>
               <div><dt>資料來源</dt><dd data-chart-source></dd></div>
             </dl>
@@ -879,6 +888,7 @@
       "name": "琦琦輸入法",
       "version": "1.5.6",
       "footprint": 461,
+      "primaryCer": 0.0748,
       "correct": {
         "primary": {
           "all": 2990,
@@ -902,6 +912,7 @@
       "name": "Project Key",
       "version": "0.17.4（30）",
       "footprint": 719,
+      "primaryCer": 0.0138,
       "correct": {
         "primary": {
           "all": 5019,
@@ -925,6 +936,7 @@
       "name": "善解輸入法",
       "version": "1.2.2（預設設定）",
       "footprint": 2433,
+      "primaryCer": 0.018,
       "correct": {
         "primary": {
           "all": 4868,
@@ -948,6 +960,7 @@
       "name": "靈犀注音（0c）",
       "version": "0.2.19",
       "footprint": 2809,
+      "primaryCer": 0.0194,
       "correct": {
         "primary": {
           "all": 4796,
@@ -971,6 +984,7 @@
       "name": "macOS 內建注音",
       "version": "104（519）",
       "footprint": 224,
+      "primaryCer": 0.0352,
       "correct": {
         "primary": {
           "all": 4272,
@@ -994,6 +1008,7 @@
       "name": "Taipo",
       "version": "0.1.0-beta（202612111146）",
       "footprint": 1295,
+      "primaryCer": 0.0412,
       "correct": {
         "primary": {
           "all": 4062,
@@ -1017,6 +1032,7 @@
       "name": "狗哥智慧輸入法",
       "version": "1.7.0（445）",
       "footprint": 476,
+      "primaryCer": 0.0395,
       "correct": {
         "primary": {
           "all": 4034,
@@ -1040,6 +1056,7 @@
       "name": "千秋",
       "version": "1.2.10",
       "footprint": 405,
+      "primaryCer": 0.0467,
       "correct": {
         "primary": {
           "all": 3921,
@@ -1063,6 +1080,7 @@
       "name": "知音",
       "version": "0.1.9",
       "footprint": 20819,
+      "primaryCer": 0.1692,
       "correct": {
         "primary": {
           "all": 3087,
@@ -1086,6 +1104,7 @@
       "name": "唯音",
       "version": "5.1.5（5150）",
       "footprint": 584,
+      "primaryCer": 0.0753,
       "correct": {
         "primary": {
           "all": 3077,
@@ -1109,6 +1128,7 @@
       "name": "小麥注音",
       "version": "3.1.1（2510）",
       "footprint": 137,
+      "primaryCer": 0.0733,
       "correct": {
         "primary": {
           "all": 2975,
@@ -1132,6 +1152,7 @@
       "name": "如喜",
       "version": "0.9.9.12.6",
       "footprint": 1506,
+      "primaryCer": 0.0768,
       "correct": {
         "primary": {
           "all": 2961,

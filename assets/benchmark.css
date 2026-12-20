@@ -160,6 +160,7 @@
   outline: 2px solid var(--purple-dark);
   outline-offset: 1px;
 }
+.benchmark-chart-controls .benchmark-chart-scope { margin: .45rem 0; font-size: .85rem; }
 .benchmark-chart-picker { display: grid; gap: .3rem; }
 .benchmark-chart-picker select {
   min-height: 50px;
@@ -278,6 +279,7 @@
   padding-block: .4rem;
   border-top: 1px solid var(--line);
 }
+.benchmark-chart-detail dl > div[hidden] { display: none; }
 .benchmark-chart-detail dt { color: var(--muted); font-size: .8rem; }
 .benchmark-chart-detail dd { margin: 0; text-align: right; font-size: .875rem; font-weight: 600; }
 .benchmark-chart-section .benchmark-chart-note { margin-block: .7rem; font-size: .875rem; }
